@@ -503,7 +503,7 @@ public class MainActivity extends Activity {
             DataInputStream input =
                     new DataInputStream(activeSocket.getInputStream());
 
-            while (running && !activeSocket.isClosed()) {
+            while (running) {
                 int type = input.readUnsignedByte();
                 int length = input.readInt();
 
